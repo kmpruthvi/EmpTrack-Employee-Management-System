@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+
+  /* Strong blue gradient background */
+  background: linear-gradient(135deg, #0f2027, blue, #2c5364);
+  min-height: 100vh;
+}
+
+/* Clean register card */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+
+  /* deeper shadow for contrast */
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* Headings */
+h1, h2 {
+  text-align: center;
+  color: #0f2027;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Inputs */
+input, select {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+input:focus, select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+  outline: none;
+}
+
+/* Primary Button */
+button {
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+
+  /* vibrant blue */
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(0, 123, 255, 0.5);
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Table header */
+thead {
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: white;
+}
+
+th, td {
+  padding: 14px;
+  text-align: center;
+}
+
+/* Table rows */
+tbody tr {
+  border-bottom: 1px solid #eee;
+  transition: 0.3s;
+}
+
+tbody tr:hover {
+  background: #eaf4ff;
+}
+
+/* Action buttons */
+.btn-edit {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+.btn-delete {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+
+/* Subtle glow effect */
+.container:hover {
+  transform: translateY(-3px);
+  transition: 0.3s ease;
+}

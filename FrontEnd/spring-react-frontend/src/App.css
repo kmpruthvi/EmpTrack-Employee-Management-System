@@ -1,0 +1,112 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* PAGE BACKGROUND */
+body{
+  background-color: #f4f7fc;
+}
+
+/* EMPLOYEE TABLE */
+table{
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* TABLE HEADER */
+table thead{
+  background-color: #0d6efd;
+  color: white;
+}
+
+/* TABLE ROW HOVER */
+table tbody tr:hover{
+  background-color: #dbeafe;
+  transition: 0.3s;
+  cursor: pointer;
+  transform: scale(1.01);
+}
+
+/* ALTERNATE ROW COLORS */
+table tbody tr:nth-child(even){
+  background-color: #f8f9fa;
+}
+
+/* SEARCH INPUT */
+.form-control{
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+/* SORT DROPDOWN */
+.form-select{
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+/* TOTAL EMPLOYEE CARD */
+.alert{
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 10px;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+}
+
+/* BUTTON EFFECT */
+.btn{
+  transition: 0.3s;
+  border-radius: 8px;
+}
+
+.btn:hover{
+  transform: scale(1.08);
+}
+
+/* DATE & TIME */
+h6{
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* TABLE SHADOW */
+.shadow{
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.15) !important;
+}

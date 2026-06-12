@@ -1,0 +1,14 @@
+FrontEnd/node_modules/
+FrontEnd/build/
+FrontEnd/dist/
+
+BackEnd/target/
+
+.idea/
+.vscode/
+
+.env
+*.log
+
+Thumbs.db
+.DS_Store
